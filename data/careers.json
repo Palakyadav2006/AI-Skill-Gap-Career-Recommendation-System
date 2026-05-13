@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Data Scientist",
+    "skills": ["Python", "Machine Learning", "Statistics", "SQL"],
+    "roadmap": [
+      "Learn Python",
+      "Study Machine Learning",
+      "Practice Data Analysis",
+      "Build AI Projects"
+    ]
+  },
+  {
+    "name": "Web Developer",
+    "skills": ["HTML", "CSS", "JavaScript", "React"],
+    "roadmap": [
+      "Learn HTML & CSS",
+      "Learn JavaScript",
+      "Build Projects",
+      "Learn React"
+    ]
+  },
+  {
+    "name": "Cyber Security Analyst",
+    "skills": ["Networking", "Linux", "Ethical Hacking", "Python"],
+    "roadmap": [
+      "Learn Networking",
+      "Understand Linux",
+      "Practice Security Labs",
+      "Get Cybersecurity Certifications"
+    ]
+  }
+]

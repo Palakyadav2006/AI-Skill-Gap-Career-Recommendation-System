@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Career Recommendation</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="left-section">
+        <h1>AI-Based Skill Gap Identification & Career Recommendation System</h1>
+
+        <p>
+            Discover your ideal career path using Artificial Intelligence.
+        </p>
+
+        <form id="careerForm">
+
+            <label>Enter Skills (comma separated)</label>
+            <input type="text" id="skills" placeholder="Python, HTML, CSS">
+
+            <label>Interest</label>
+            <input type="text" id="interest" placeholder="AI, Web Development">
+
+            <label>CGPA</label>
+            <input type="number" id="cgpa" step="0.1" placeholder="8.5">
+
+            <button type="submit">Analyze Career</button>
+
+        </form>
+    </div>
+
+    <div class="right-section">
+
+        <div class="result-card">
+
+            <h2>Career Recommendation</h2>
+
+            <div id="result"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/script.js"></script>
+
+</body>
+</html>
